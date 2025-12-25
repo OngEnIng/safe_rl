@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib
 import torch
-import gym
+import gymnasium as gym
 from ppo_agent import PPOAgent
 from platoon_env import PlatoonEnv
 import pandas as pd
