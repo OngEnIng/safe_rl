@@ -1,7 +1,8 @@
-torch
 numpy
 pandas
 gym
 matplotlib
 padasip
 qpth
+tensorboard
+scikit-learn

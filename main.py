@@ -146,7 +146,7 @@ if __name__ == "__main__":
     # Set the device
     device = 'cpu' #'cuda' if torch.cuda.is_available() else 'cpu'
     # Set the safety layer
-    safety_layer_enabled = True
+    safety_layer_enabled = False
     safety_layer_no_grad = False
     nn_cbf_enabled = False
     nn_cbf_update = False
