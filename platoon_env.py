@@ -1,6 +1,6 @@
 import gymnasium as gym
 import numpy as np
-from gym import spaces
+from gymnasium import spaces
 from ovm import OptimalVelocityModel
 
 class PlatoonEnv(gym.Env):
